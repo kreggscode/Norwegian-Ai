@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Norwegian Alphabets AI - Learn Norwegian with AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #002868 0%, #4A90E2 50%, #00D9A3 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+        
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.5em;
+            opacity: 0.95;
+            margin-bottom: 30px;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            padding: 18px 40px;
+            background: white;
+            color: #002868;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: bold;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            color: #002868;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .feature-card p {
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        .screenshots {
+            text-align: center;
+            margin: 80px 0;
+        }
+        
+        .screenshots h2 {
+            color: white;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+        }
+        
+        .screenshot-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .screenshot {
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+            margin-top: 60px;
+        }
+        
+        .footer-links {
+            margin: 20px 0;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            opacity: 0.9;
+            transition: opacity 0.3s;
+        }
+        
+        .footer-links a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+            
+            .subtitle {
+                font-size: 1.2em;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🇳🇴 Norwegian Alphabets AI</h1>
+            <p class="subtitle">Master Norwegian Language with AI-Powered Learning</p>
+            <a href="https://play.google.com/store/apps/details?id=com.kreggscode.norwegianalphabets" class="download-btn">
+                📱 Download on Google Play
+            </a>
+        </header>
+        
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🔤</div>
+                <h3>Norwegian Alphabets</h3>
+                <p>Learn all 29 Norwegian letters including Æ, Ø, and Å with pronunciation guides and examples.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+                <h3>Rich Vocabulary</h3>
+                <p>Master 50+ common words, 20+ essential verbs, and useful phrases for everyday conversations.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3>AI Scanner</h3>
+                <p>Point your camera at objects and instantly get Norwegian translations with ML Kit technology.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🤖</div>
+                <h3>AI Teacher</h3>
+                <p>Chat with an intelligent AI tutor powered by Pollinations AI for personalized learning.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🎭</div>
+                <h3>Norwegian Culture</h3>
+                <p>Explore Norway's rich history, cuisine, traditions, and natural wonders.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔊</div>
+                <h3>Pronunciation</h3>
+                <p>Hear correct Norwegian pronunciation with Text-to-Speech for every word and phrase.</p>
+            </div>
+        </div>
+        
+        <div class="screenshots">
+            <h2>Beautiful & Intuitive Design</h2>
+            <div class="screenshot-grid">
+                <div class="screenshot">
+                    <h4>🏠 Home Screen</h4>
+                    <p>Quick access to all features</p>
+                </div>
+                <div class="screenshot">
+                    <h4>🔤 Alphabets</h4>
+                    <p>Interactive letter learning</p>
+                </div>
+                <div class="screenshot">
+                    <h4>📸 Scanner</h4>
+                    <p>Real-time object detection</p>
+                </div>
+                <div class="screenshot">
+                    <h4>💬 AI Chat</h4>
+                    <p>Conversational learning</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <h3>Norwegian Alphabets AI</h3>
+            <p>Your gateway to mastering the Norwegian language</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms & Conditions</a>
+                <a href="mailto:kreg9da@gmail.com">Contact Us</a>
+            </div>
+            <p>&copy; 2024 KreggsCode. All rights reserved.</p>
+            <p>Made with ❤️ for Norwegian language learners</p>
+        </footer>
+    </div>
+</body>
+</html>
